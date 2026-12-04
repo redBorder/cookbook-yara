@@ -1,6 +1,11 @@
 cookbook-yara CHANGELOG
 ===============
 
+## 0.3.0
+
+  - José Jiménez
+    - [022269d] Replace logstash with redborder-vortex
+
 ## 0.2.2
 
   - manegron
