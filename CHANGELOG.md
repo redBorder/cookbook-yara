@@ -1,6 +1,13 @@
 cookbook-yara CHANGELOG
 ===============
 
+## 0.3.1
+
+  - Miguel Negrón
+    - [ef3dfab] Merge pull request #19 from redBorder/feature/sbom
+  - manegron
+    - [ef3dfab] Generate the SBOM and the vulnerability report of each release
+
 ## 0.3.0
 
   - José Jiménez
