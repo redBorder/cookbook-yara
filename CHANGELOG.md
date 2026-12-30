@@ -1,6 +1,13 @@
 cookbook-yara CHANGELOG
 ===============
 
+## 0.3.4
+
+  - Miguel Negrón
+    - [36383e6] Merge pull request #25 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [9a4d285] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 0.3.3
 
   - Miguel Negrón
