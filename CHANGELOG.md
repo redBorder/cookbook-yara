@@ -1,6 +1,13 @@
 cookbook-yara CHANGELOG
 ===============
 
+## 0.3.3
+
+  - Miguel Negrón
+    - [41da038] Merge pull request #24 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [80f4401] Update the pinned actions to their Node 24 versions
+
 ## 0.3.2
 
   - Miguel Negrón
