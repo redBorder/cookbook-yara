@@ -1,6 +1,13 @@
 cookbook-yara CHANGELOG
 ===============
 
+## 0.3.2
+
+  - Miguel Negrón
+    - [ba6d0e3] Merge pull request #20 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [81d2c8f] Pin the CI tools and restrict the workflow token
+
 ## 0.3.1
 
   - Miguel Negrón
